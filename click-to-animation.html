@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Click to Animate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <button onclick="showBox()">Click Me for Surprise 🎉</button>
+    <div id="box" class="box hidden">🎂 Happy Birthday My Dear Sabi beta 😘
+</div>
+    <div class="balloons">
+      <div class="balloon" style="--color: #ff4d4d;"></div>
+      <div class="balloon" style="--color: #4dff4d;"></div>
+      <div class="balloon" style="--color: #4d4dff;"></div>
+      <div class="balloon" style="--color: #ffff4d;"></div>
+  </div>
+
+  <script>
+    function showBox() {
+      const box = document.getElementById('box');
+      box.classList.remove('hidden');
+      box.classList.add('animate');
+    }
+  </script>
+</body>
+</html>
